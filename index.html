@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A plain HTML site on Cloudflare Workers." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <title>HTML on Cloudflare</title>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">HTML · Cloudflare Workers</p>
+      <h1>It works.</h1>
+      <p class="lead">Plain HTML, CSS and JavaScript, with an API when you need one. Push to the default branch and it deploys.</p>
+
+      <section class="card">
+        <div class="row">
+          <div>
+            <h2>Call the API</h2>
+            <p><code>worker/index.ts</code> runs on Workers.</p>
+          </div>
+          <button type="button" id="call">GET /api/hello</button>
+        </div>
+        <pre id="result" aria-live="polite" hidden></pre>
+      </section>
+
+      <h2>Start here</h2>
+      <ul>
+        <li><code>index.html</code><p>Edit this page. Its styles and script are in src/.</p></li>
+        <li><code>worker/index.ts</code><p>Add API routes.</p></li>
+        <li><code>cloudflare.config.ts</code><p>Add variables and bindings (D1, KV, R2) here.</p></li>
+      </ul>
+    </main>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>
